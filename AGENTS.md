@@ -23,5 +23,5 @@ The keys-port "KeyLab mkII Serum Browse" script and tom's logon golden state liv
 
 ## Rules
 
-- Scripts were validated on FL 26.1.6. tom runs 26.2.1 (2026-12-18), so re-check the behaviour before relying on old notes.
+- The scripts were tested in the flsim simulator, not in FL itself. tom runs FL 26.2.1 (2026-12-18). Only "open() is blocked" was ever measured in real FL; the other quirks in docs/ are still hypotheses.
 - Never attach scripts or change FL MIDI settings on tom without Jarad's go-ahead (see the incident).
